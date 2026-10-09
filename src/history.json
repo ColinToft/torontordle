@@ -764,6 +764,61 @@
       "date": "2026-09-28",
       "diagnosis": "Cutaneous T-Cell Lymphoma (Mycosis Fungoides)",
       "id": 55
+    },
+    {
+      "date": "2026-09-29",
+      "diagnosis": "Small Cell Lung Cancer (SCLC)",
+      "id": 49
+    },
+    {
+      "date": "2026-09-30",
+      "diagnosis": "Rectal Adenocarcinoma",
+      "id": 48
+    },
+    {
+      "date": "2026-10-01",
+      "diagnosis": "Myocardial Infarction",
+      "id": 25
+    },
+    {
+      "date": "2026-10-02",
+      "diagnosis": "1p36 Deletion Syndrome",
+      "id": 21
+    },
+    {
+      "date": "2026-10-03",
+      "diagnosis": "Rett Syndrome",
+      "id": 19
+    },
+    {
+      "date": "2026-10-04",
+      "diagnosis": "Greenstick Fracture",
+      "id": 26
+    },
+    {
+      "date": "2026-10-05",
+      "diagnosis": "Cervical Cancer",
+      "id": 44
+    },
+    {
+      "date": "2026-10-06",
+      "diagnosis": "Retinoblastoma (Non-Hereditary)",
+      "id": 46
+    },
+    {
+      "date": "2026-10-07",
+      "diagnosis": "Fragile X Syndrome",
+      "id": 18
+    },
+    {
+      "date": "2026-10-08",
+      "diagnosis": "Diffuse Large B-cell Lymphoma (DLBCL)",
+      "id": 47
+    },
+    {
+      "date": "2026-10-09",
+      "diagnosis": "Achondroplasia",
+      "id": 17
     }
   ],
   "2": [
@@ -1607,6 +1662,66 @@
       "diagnosis": "Pyloric Stenosis",
       "id": 2,
       "reset": true
+    },
+    {
+      "date": "2026-09-29",
+      "diagnosis": "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+      "id": 1
+    },
+    {
+      "date": "2026-09-30",
+      "diagnosis": "Pyloric Stenosis",
+      "id": 2,
+      "reset": true
+    },
+    {
+      "date": "2026-10-01",
+      "diagnosis": "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+      "id": 1
+    },
+    {
+      "date": "2026-10-02",
+      "diagnosis": "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+      "id": 1,
+      "reset": true
+    },
+    {
+      "date": "2026-10-03",
+      "diagnosis": "Pyloric Stenosis",
+      "id": 2
+    },
+    {
+      "date": "2026-10-04",
+      "diagnosis": "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+      "id": 1,
+      "reset": true
+    },
+    {
+      "date": "2026-10-05",
+      "diagnosis": "Pyloric Stenosis",
+      "id": 2
+    },
+    {
+      "date": "2026-10-06",
+      "diagnosis": "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+      "id": 1,
+      "reset": true
+    },
+    {
+      "date": "2026-10-07",
+      "diagnosis": "Pyloric Stenosis",
+      "id": 2
+    },
+    {
+      "date": "2026-10-08",
+      "diagnosis": "Lambert-Eaton Myasthenic Syndrome (LEMS)",
+      "id": 1,
+      "reset": true
+    },
+    {
+      "date": "2026-10-09",
+      "diagnosis": "Pyloric Stenosis",
+      "id": 2
     }
   ]
 }
